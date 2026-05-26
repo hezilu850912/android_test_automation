@@ -1,0 +1,55 @@
+{
+  "name": "settings-about-phone",
+  "steps": [
+    {
+      "type": "press",
+      "key": "HOME"
+    },
+    {
+      "type": "wait",
+      "ms": 800
+    },
+    {
+      "type": "tap_text",
+      "text": "Settings"
+    },
+    {
+      "type": "wait_until_text",
+      "text": "Connections",
+      "timeout_ms": 6000
+    },
+    {
+      "type": "swipe",
+      "from": [540, 1850],
+      "to": [540, 450],
+      "duration": 600
+    },
+    {
+      "type": "wait",
+      "ms": 500
+    },
+    {
+      "type": "swipe",
+      "from": [540, 1850],
+      "to": [540, 450],
+      "duration": 600
+    },
+    {
+      "type": "wait",
+      "ms": 500
+    },
+    {
+      "type": "tap_text",
+      "text": "About phone",
+      "clickable_only": false
+    },
+    {
+      "type": "wait",
+      "ms": 1000
+    },
+    {
+      "type": "screenshot",
+      "save_as": "artifacts/settings-about-phone.png"
+    }
+  ]
+}

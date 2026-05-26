@@ -1,0 +1,29 @@
+{
+  "name": "open-alexa",
+  "steps": [
+    {
+      "type": "press",
+      "key": "HOME"
+    },
+    {
+      "type": "wait",
+      "ms": 800
+    },
+    {
+      "type": "tap_text",
+      "text": "Amazon Alexa"
+    },
+    {
+      "type": "wait",
+      "ms": 1500
+    },
+    {
+      "type": "tap_desc",
+      "content_desc": "Tab, Devices"
+    },
+    {
+      "type": "screenshot",
+      "save_as": "artifacts/alexa-opened.png"
+    }
+  ]
+}

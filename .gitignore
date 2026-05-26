@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+.DS_Store
+.vscode/
+.idea/
+
+examples/artifacts/
+artifacts/
+
+.env
+.venv/
+venv/
